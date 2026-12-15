@@ -42,7 +42,7 @@ Send `initialize` first to learn `serverInfo` and the negotiated protocol versio
 | `request_quote_link` | `vendor_id` (req), `user_request_summary` (req, 1–1000 chars) | Creates a quote-request deep link that opens the business page with the request pre-filled. |
 | `get_theme_maps` | `region?`, `category?`, `limit?` (1–10, default 5) | Recommends curated theme maps (테마지도) — themed routes with ordered stops, built by local regulars. |
 | `get_theme_map_detail` | `map_id` (req) | Full route of a theme map: ordered stops (vendors / tourist spots / festivals) with region-level addresses and trust flags. |
-| `get_vendor_interview` | `vendor_id` (req) | `{ summary, url }` — the owner's story as one single-line summary plus its source page. The interview summary (≤400 chars), or the owner's own note (phone numbers masked) when there is no interview. The full interview text is intentionally **not** returned; `url` opens it. |
+| `get_vendor_interview` | `vendor_id` (req) | `{ summary, images, url }` — the owner's story as one single-line summary, up to 3 photo URLs (each with a caption), and its source page. The interview summary (≤400 chars), or the owner's own note (phone numbers masked) when there is no interview. The full interview text is intentionally **not** returned; `url` opens it. |
 
 ## Typical Workflow
 
