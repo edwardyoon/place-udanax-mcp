@@ -38,7 +38,7 @@ Send `initialize` first to learn `serverInfo` and the negotiated protocol versio
 | :--- | :--- | :--- |
 | `get_categories_and_regions` | — | Returns service categories and supported regions. Call first to check coverage — region strings returned here are the exact values that work best for `location`. |
 | `search_local_vendors` | `location` (req), `category?`, `keyword?` | Searches local vendors (up to 5). Returns masked items (name, region-level address, category, trust flags, `detail_url`) plus match-quality meta (`count`, `filters_applied`, `filter_reason`). |
-| `get_vendor_detail` | `vendor_id` (req) | Detailed profile: handled equipment/brands, service area, business hours, certifications (baeknyeon-ga, chakhan, onnuri), owner intro, trust signals. |
+| `get_vendor_detail` | `vendor_id` (req) | Detailed profile: handled equipment/brands, service area, business hours, certifications (baeknyeon-ga, chakhan, onnuri), owner intro, trust signals, and the customer perception poll result (`perception`) when visitors have voted. |
 | `request_quote_link` | `vendor_id` (req), `user_request_summary` (req, 1–1000 chars) | Creates a quote-request deep link that opens the business page with the request pre-filled. |
 | `get_theme_maps` | `region?`, `category?`, `limit?` (1–10, default 5) | Recommends curated theme maps (테마지도) — themed routes with ordered stops, built by local regulars. |
 | `get_theme_map_detail` | `map_id` (req) | Full route of a theme map: ordered stops (vendors / tourist spots / festivals) with region-level addresses and trust flags. |
